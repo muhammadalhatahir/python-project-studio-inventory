@@ -300,27 +300,6 @@ The test suite includes 15 test cases:
 
 ## Author Details
 
-Update the following placeholders before publishing the GitHub repository:
-
 - **Full name:** [Muhammad Talha Tahir]
 - **GitHub username:** [muhammadtalhatahir]
 - **Email address:** [muhammadtalhatahir01@gmail.com]
-
-## GitHub Repository
-
-Recommended public repository name: `python-project-studio-inventory`
-
-```bash
-git init
-git add .
-git commit -m "Build Inventory Management System"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/python-project-studio-inventory.git
-git push -u origin main
-```
-
----
-Built as an individual Project Studio assessment submission.
-
-### Starter catalogue
-On the first visit, the app automatically adds 15 common product categories and 8 example wholesale sourcing websites (Alibaba.com, AliExpress, 1688.com, Made-in-China.com, Global Sources, DHgate, TradeKey and Wholesale Central) if the catalogue is empty. A supplier is optional when adding a product; category remains required. These websites are examples only—verify seller reliability, shipping, import duties and payment protections before ordering.
