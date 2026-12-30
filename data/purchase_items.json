@@ -1,0 +1,10 @@
+[
+  {
+    "purchase_item_id": "PIT-4B6C0763",
+    "purchase_id": "PUR-ABB3EDC1",
+    "product_id": "PRD-F666C0F7",
+    "quantity": 20,
+    "unit_cost": 1000.0,
+    "subtotal": 20000.0
+  }
+]

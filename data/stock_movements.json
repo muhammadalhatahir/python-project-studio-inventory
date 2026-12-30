@@ -1,0 +1,29 @@
+[
+  {
+    "movement_id": "MOV-A4CDC80D",
+    "product_id": "PRD-D06E69A5",
+    "movement_type": "OUT",
+    "quantity": 1,
+    "reference_id": "SAL-351CD046",
+    "movement_date": "2026-12-28 22:01:07",
+    "reason": "Customer sale"
+  },
+  {
+    "movement_id": "MOV-1533F6EC",
+    "product_id": "PRD-F666C0F7",
+    "movement_type": "IN",
+    "quantity": 20,
+    "reference_id": "PUR-ABB3EDC1",
+    "movement_date": "2026-12-28 22:21:39",
+    "reason": "Purchase received"
+  },
+  {
+    "movement_id": "MOV-3D15FBC1",
+    "product_id": "PRD-F666C0F7",
+    "movement_type": "OUT",
+    "quantity": 5,
+    "reference_id": "SAL-304EDCE9",
+    "movement_date": "2026-12-28 22:22:30",
+    "reason": "Customer sale"
+  }
+]

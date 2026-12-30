@@ -1,0 +1,74 @@
+[
+  {
+    "supplier_id": "SUP-START-01",
+    "supplier_name": "Alibaba.com",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.alibaba.com/"
+  },
+  {
+    "supplier_id": "SUP-START-02",
+    "supplier_name": "AliExpress",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.aliexpress.com/"
+  },
+  {
+    "supplier_id": "SUP-START-03",
+    "supplier_name": "1688.com",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.1688.com/"
+  },
+  {
+    "supplier_id": "SUP-START-04",
+    "supplier_name": "Made-in-China.com",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.made-in-china.com/"
+  },
+  {
+    "supplier_id": "SUP-START-05",
+    "supplier_name": "Global Sources",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.globalsources.com/"
+  },
+  {
+    "supplier_id": "SUP-START-06",
+    "supplier_name": "DHgate",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.dhgate.com/"
+  },
+  {
+    "supplier_id": "SUP-START-07",
+    "supplier_name": "TradeKey",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.tradekey.com/"
+  },
+  {
+    "supplier_id": "SUP-START-08",
+    "supplier_name": "Wholesale Central",
+    "contact_person": "",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "website": "https://www.wholesalecentral.com/"
+  }
+]

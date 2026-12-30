@@ -1,0 +1,77 @@
+[
+  {
+    "category_id": "CAT-START-01",
+    "category_name": "Electronics",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-02",
+    "category_name": "Mobile Phones & Accessories",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-03",
+    "category_name": "Computers & Laptops",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-04",
+    "category_name": "Home & Kitchen",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-05",
+    "category_name": "Clothing & Fashion",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-06",
+    "category_name": "Beauty & Personal Care",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-07",
+    "category_name": "Health & Wellness",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-08",
+    "category_name": "Grocery & Food",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-09",
+    "category_name": "Sports & Fitness",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-10",
+    "category_name": "Toys & Games",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-11",
+    "category_name": "Automotive & Motorcycle",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-12",
+    "category_name": "Office & Stationery",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-13",
+    "category_name": "Furniture & Home Decor",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-14",
+    "category_name": "Tools & Hardware",
+    "description": "Starter category"
+  },
+  {
+    "category_id": "CAT-START-15",
+    "category_name": "Baby & Kids Products",
+    "description": "Starter category"
+  }
+]

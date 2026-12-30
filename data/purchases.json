@@ -1,0 +1,9 @@
+[
+  {
+    "purchase_id": "PUR-ABB3EDC1",
+    "supplier_id": "SUP-START-01",
+    "purchase_date": "2026-12-28 22:21:39",
+    "total_amount": 20000.0,
+    "status": "CONFIRMED"
+  }
+]
